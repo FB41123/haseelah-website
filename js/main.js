@@ -1,7 +1,7 @@
 /**
  * Haseelah (حصيلة) — Main Client JavaScript
  * Pure Vanilla JS: App Config, APK Download Handler, Scroll Reveal Animations,
- * Bilingual (AR/EN) Engine, Responsive Menu, Interactive Mockup Showcase
+ * Interactive 6-Screen App Tour, Bilingual (AR/EN) Engine & Mobile Nav
  */
 
 // Single centralized configuration for APK downloads & release metadata
@@ -192,8 +192,8 @@ const APP_CONFIG = {
         });
       },
       {
-        threshold: 0.12,
-        rootMargin: '0px 0px -36px 0px'
+        threshold: 0.1,
+        rootMargin: '0px 0px -30px 0px'
       }
     );
 
@@ -201,15 +201,57 @@ const APP_CONFIG = {
   }
   setupScrollReveal();
 
-  // --- 5. Automatic Screenshot Fallback Handler ---
-  document.querySelectorAll('.device-real-img').forEach((img) => {
-    if (img.complete && img.naturalWidth === 0) {
-      img.classList.add('is-missing');
+  // --- 5. Interactive 6-Screen App Tour Navigation ---
+  function setupAppTour() {
+    const track = document.getElementById('tour-track');
+    const pills = document.querySelectorAll('.tour-pill');
+    const slides = document.querySelectorAll('.tour-slide');
+    const prevBtn = document.getElementById('tour-prev');
+    const nextBtn = document.getElementById('tour-next');
+
+    if (!track || slides.length === 0) return;
+
+    let activeIndex = 0;
+
+    function selectSlide(idx, shouldScroll) {
+      activeIndex = Math.max(0, Math.min(slides.length - 1, idx));
+      pills.forEach((p, i) => p.classList.toggle('active', i === activeIndex));
+      slides.forEach((s, i) => s.classList.toggle('is-focused', i === activeIndex));
+
+      if (shouldScroll) {
+        slides[activeIndex].scrollIntoView({
+          behavior: 'smooth',
+          inline: 'center',
+          block: 'nearest'
+        });
+      }
     }
-    img.addEventListener('error', () => {
-      img.classList.add('is-missing');
+
+    pills.forEach((pill, idx) => {
+      pill.addEventListener('click', () => selectSlide(idx, true));
     });
-  });
+
+    slides.forEach((slide, idx) => {
+      slide.addEventListener('click', () => selectSlide(idx, true));
+    });
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', () => {
+        const nextIdx = activeIndex > 0 ? activeIndex - 1 : slides.length - 1;
+        selectSlide(nextIdx, true);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', () => {
+        const nextIdx = activeIndex < slides.length - 1 ? activeIndex + 1 : 0;
+        selectSlide(nextIdx, true);
+      });
+    }
+
+    selectSlide(0, false);
+  }
+  setupAppTour();
 
   // --- 6. Sticky Header on Scroll ---
   const header = document.querySelector('.site-header');
@@ -258,17 +300,17 @@ const APP_CONFIG = {
       ar: {
         badge: 'مكتبة حرة دون اتصال',
         items: [
-          { title: 'شرح كتاب التوحيد — الشريط الأول', sub: 'الشيخ صالح الفوزان • 45 دقيقة', icon: 'audio' },
-          { title: 'تفسير جزء عم — سورة النبأ', sub: 'الشيخ ابن عثيمين رحمه الله • 32 دقيقة', icon: 'audio' },
-          { title: 'الأربعون النووية — الحديث الأول', sub: 'الشيخ عبدالمحسن العباد • 28 دقيقة', icon: 'audio' }
+          { title: 'شرح كتاب التوحيد — المجلس الأول', sub: 'الشيخ د. عبد الله بن صالح • 45 دقيقة', icon: 'audio' },
+          { title: 'تفسير جزء عمّ — سورة النبأ', sub: 'الشيخ محمد بن علي • 32 دقيقة', icon: 'audio' },
+          { title: 'الأربعون النووية — الحديث الأول', sub: 'الشيخ أحمد بن سالم • 28 دقيقة', icon: 'audio' }
         ]
       },
       en: {
         badge: 'Offline Audio Library',
         items: [
-          { title: 'Kitab At-Tawheed — Lesson 1', sub: 'Sheikh Saleh Al-Fawzan • 45 mins', icon: 'audio' },
-          { title: 'Tafseer Juz Amma — An-Naba', sub: 'Sheikh Ibn Uthaymeen • 32 mins', icon: 'audio' },
-          { title: 'The 40 Nawawi Hadiths — #1', sub: 'Sheikh Abdul-Muhsin Al-Abbad • 28 mins', icon: 'audio' }
+          { title: 'Kitab At-Tawheed — Session 1', sub: 'Sheikh Dr. Abdullah bin Saleh • 45 mins', icon: 'audio' },
+          { title: 'Tafseer Juz Amma — An-Naba', sub: 'Sheikh Mohammed bin Ali • 32 mins', icon: 'audio' },
+          { title: 'The 40 Nawawi Hadiths — #1', sub: 'Sheikh Ahmed bin Salem • 28 mins', icon: 'audio' }
         ]
       }
     },
@@ -276,17 +318,17 @@ const APP_CONFIG = {
       ar: {
         badge: 'جداول الدروس الأسبوعية',
         items: [
-          { title: 'درس السبت: صحيح البخاري', sub: 'جامع الصديق • بعد صلاة المغرب', icon: 'calendar' },
-          { title: 'درس الاثنين: بلوغ المرام', sub: 'جامع الخير • بعد صلاة العشاء', icon: 'calendar' },
-          { title: 'محاضرة عامة: فضل طلب العلم', sub: 'جامع الرحمن • الجمعة بعد العصر', icon: 'calendar' }
+          { title: 'درس السبت: شرح كتاب التوحيد', sub: 'جامع الرحمن — المنصورة، عدن • بعد صلاة المغرب', icon: 'calendar' },
+          { title: 'درس الأحد: دروس من رياض الصالحين', sub: 'جامع النور — خورمكسر، عدن • بعد صلاة العشاء', icon: 'calendar' },
+          { title: 'محاضرة الثلاثاء: شرح بلوغ المرام', sub: 'جامع الخير — جعار، أبين • بعد صلاة المغرب', icon: 'calendar' }
         ]
       },
       en: {
         badge: 'Weekly Lesson Schedules',
         items: [
-          { title: 'Saturday: Sahih Al-Bukhari', sub: 'Al-Siddiq Mosque • After Maghrib', icon: 'calendar' },
-          { title: 'Monday: Bulugh Al-Maram', sub: 'Al-Khair Mosque • After Isha', icon: 'calendar' },
-          { title: 'Public Lecture: Seeking Knowledge', sub: 'Al-Rahman Mosque • Friday After Asr', icon: 'calendar' }
+          { title: 'Saturday: Kitab At-Tawheed', sub: 'Al-Rahman Mosque, Aden • After Maghrib', icon: 'calendar' },
+          { title: 'Sunday: Riyad As-Salihin', sub: 'Al-Noor Mosque, Aden • After Isha', icon: 'calendar' },
+          { title: 'Tuesday: Bulugh Al-Maram', sub: 'Al-Khair Mosque, Abyan • After Maghrib', icon: 'calendar' }
         ]
       }
     },
@@ -294,17 +336,17 @@ const APP_CONFIG = {
       ar: {
         badge: 'المساجد والمشايخ المعتمدون',
         items: [
-          { title: 'جامع الصديق — المنصورة', sub: 'دروس يومية ومصلى للنساء', icon: 'mosque' },
-          { title: 'جامع الرحمن — خور مكسر', sub: 'سلاسل الفقه والتفسير الأسبوعية', icon: 'mosque' },
-          { title: 'جامع التقوى — زنجبار', sub: 'محاضرات ودورات علمية موسمية', icon: 'mosque' }
+          { title: 'جامع الرحمن — المنصورة، عدن', sub: 'الشيخ د. عبد الله بن صالح', icon: 'mosque' },
+          { title: 'جامع النور — خورمكسر، عدن', sub: 'الشيخ محمد بن علي', icon: 'mosque' },
+          { title: 'جامع الخير — جعار، أبين', sub: 'الشيخ سعيد باوزير', icon: 'mosque' }
         ]
       },
       en: {
         badge: 'Verified Mosques & Scholars',
         items: [
-          { title: 'Al-Siddiq Mosque — Al-Mansoora', sub: 'Daily lessons & dedicated facilities', icon: 'mosque' },
-          { title: 'Al-Rahman Mosque — Khormaksar', sub: 'Weekly Fiqh & Tafseer series', icon: 'mosque' },
-          { title: 'Al-Taqwa Mosque — Zinjibar', sub: 'Seasonal scientific lectures', icon: 'mosque' }
+          { title: 'Al-Rahman Mosque — Al-Mansoora, Aden', sub: 'Sheikh Dr. Abdullah bin Saleh', icon: 'mosque' },
+          { title: 'Al-Noor Mosque — Khormaksar, Aden', sub: 'Sheikh Mohammed bin Ali', icon: 'mosque' },
+          { title: 'Al-Khair Mosque — Jaar, Abyan', sub: 'Sheikh Saeed Bawazir', icon: 'mosque' }
         ]
       }
     },
@@ -312,17 +354,17 @@ const APP_CONFIG = {
       ar: {
         badge: 'مواقيت الصلاة الدقيقة',
         items: [
-          { title: 'صلاة الفجر', sub: '04:52 ص • الأذان والإقامة', icon: 'clock' },
-          { title: 'صلاة الظهر', sub: '11:48 ص • الأذان والإقامة', icon: 'clock' },
-          { title: 'صلاة العصر', sub: '02:55 م • الأذان والإقامة', icon: 'clock' }
+          { title: 'صلاة الفجر', sub: '04:55 ص • عدن', icon: 'clock' },
+          { title: 'صلاة المغرب', sub: '05:35 م • عدن', icon: 'clock' },
+          { title: 'صلاة العشاء', sub: '06:45 م • عدن', icon: 'clock' }
         ]
       },
       en: {
         badge: 'Accurate Prayer Times',
         items: [
-          { title: 'Fajr Prayer', sub: '04:52 AM • Adhan & Iqama', icon: 'clock' },
-          { title: 'Dhuhr Prayer', sub: '11:48 AM • Adhan & Iqama', icon: 'clock' },
-          { title: 'Asr Prayer', sub: '02:55 PM • Adhan & Iqama', icon: 'clock' }
+          { title: 'Fajr Prayer', sub: '04:55 AM • Aden', icon: 'clock' },
+          { title: 'Maghrib Prayer', sub: '05:35 PM • Aden', icon: 'clock' },
+          { title: 'Isha Prayer', sub: '06:45 PM • Aden', icon: 'clock' }
         ]
       }
     }

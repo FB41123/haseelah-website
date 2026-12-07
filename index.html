@@ -135,129 +135,149 @@
         </div>
       </div>
 
-      <!-- Hero Phone Showcase Mockup -->
+      <!-- Hero Phone Showcase Mockup (Authentic Haseelah Home Screen) -->
       <div class="hero-visual" data-reveal="scale" data-reveal-delay="1">
         <div class="mockup-glow"></div>
-
-        <!-- Floating Chip 1 -->
-        <div class="floating-chip floating-chip-1">
-          <div class="floating-chip-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
-              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
-            </svg>
-          </div>
-          <div>
-            <div class="floating-chip-title" data-ar="مكتبة بدون إنترنت" data-en="Offline Audio Library">مكتبة بدون إنترنت</div>
-            <div class="floating-chip-sub" data-ar="استماع فوري بدون تقطيع" data-en="Instant background playback">استماع فوري بدون تقطيع</div>
-          </div>
-        </div>
-
-        <!-- Floating Chip 2 -->
-        <div class="floating-chip floating-chip-2">
-          <div class="floating-chip-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
-              <line x1="16" y1="2" x2="16" y2="6"></line>
-              <line x1="8" y1="2" x2="8" y2="6"></line>
-            </svg>
-          </div>
-          <div>
-            <div class="floating-chip-title" data-ar="جداول الدروس الأسبوعية" data-en="Weekly Lesson Schedules">جداول الدروس الأسبوعية</div>
-            <div class="floating-chip-sub" data-ar="مواعيد المساجد المحدثة" data-en="Real-time mosque timings">مواعيد المساجد المحدثة</div>
-          </div>
-        </div>
 
         <!-- Phone Shell -->
         <div class="phone-shell hero-phone-float">
           <div class="phone-notch"></div>
           <div class="phone-screen">
-            <div class="screen-header">
-              <div class="screen-header-top">
-                <span class="screen-app-title" data-ar="حصيلة" data-en="Haseelah">حصيلة</span>
-                <span class="screen-prayer-badge" data-ar="المغرب • 05:32 م" data-en="Maghrib • 5:32 PM">المغرب • 05:32 م</span>
+            <div class="app-ui-root">
+
+              <!-- 1. Top App Header + Hijri/Gregorian Date Pill -->
+              <div class="app-ui-header">
+                <div class="app-ui-brand">
+                  <span class="app-ui-brand-title" data-ar="حصيلة" data-en="Haseelah">حصيلة</span>
+                  <span class="app-ui-brand-sub" data-ar="منصة المحاضرات والدروس" data-en="Lectures & Lessons Platform">منصة المحاضرات والدروس</span>
+                </div>
+                <span class="app-ui-date-pill" data-ar="27 جمادى الآخرة • 7 ديسمبر" data-en="27 Jumada II • Dec 7">27 جمادى الآخرة • 7 ديسمبر</span>
               </div>
-              <div class="screen-search-box">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <circle cx="11" cy="11" r="8"></circle>
-                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
-                <span data-ar="ابحث عن درس أو شيخ أو مسجد..." data-en="Search lessons, sheikhs, mosques...">ابحث عن درس أو شيخ أو مسجد...</span>
+
+              <!-- Main Scroll Area -->
+              <div class="app-ui-scroll">
+
+                <!-- 2. Emerald Green Prayer Times Card -->
+                <div class="app-ui-prayer-card">
+                  <div class="prayer-card-top">
+                    <span style="font-size: 9px; font-weight: 800;" data-ar="أوقات الصلاة" data-en="Prayer Times">أوقات الصلاة</span>
+                    <span class="prayer-loc-pill">
+                      <svg width="8" height="8" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/></svg>
+                      <span data-ar="عدن" data-en="Aden">عدن</span>
+                    </span>
+                  </div>
+                  <div class="prayer-next-row">
+                    <span class="prayer-next-label" data-ar="الصلاة القادمة" data-en="Next Prayer">الصلاة القادمة</span>
+                    <span class="prayer-next-value" data-ar="العشاء 6:45 م" data-en="Isha 6:45 PM">العشاء 6:45 م</span>
+                  </div>
+                  <div class="prayer-times-mini">
+                    <div class="pt-col"><span data-ar="الفجر" data-en="Fajr">الفجر</span><span>4:55</span></div>
+                    <div class="pt-col"><span data-ar="الظهر" data-en="Dhuhr">الظهر</span><span>11:52</span></div>
+                    <div class="pt-col"><span data-ar="العصر" data-en="Asr">العصر</span><span>3:10</span></div>
+                    <div class="pt-col"><span data-ar="المغرب" data-en="Maghrib">المغرب</span><span>5:35</span></div>
+                    <div class="pt-col is-next"><span data-ar="العشاء" data-en="Isha">العشاء</span><span>6:45</span></div>
+                  </div>
+                </div>
+
+                <!-- 3. Upcoming Lectures Card -->
+                <div class="app-ui-sec-head">
+                  <span data-ar="محاضرات قادمة" data-en="Upcoming Lectures">محاضرات قادمة</span>
+                  <span class="app-ui-sec-more" data-ar="عرض الكل" data-en="View All">عرض الكل</span>
+                </div>
+                <div class="app-ui-card">
+                  <span class="upcoming-tag-mini" data-ar="قادمة • بعد صلاة المغرب" data-en="Upcoming • After Maghrib">قادمة • بعد صلاة المغرب</span>
+                  <div class="mini-title" data-ar="شرح كتاب التوحيد" data-en="Explanation of Kitab At-Tawheed">شرح كتاب التوحيد</div>
+                  <div class="mini-sub" data-ar="الشيخ د. عبد الله بن صالح • جامع الرحمن" data-en="Sheikh Dr. Abdullah bin Saleh • Al-Rahman Mosque">الشيخ د. عبد الله بن صالح • جامع الرحمن</div>
+                </div>
+
+                <!-- 4. Top Scholars Row (Circular SVG Icon Badges) -->
+                <div class="app-ui-sec-head">
+                  <span data-ar="أبرز الشيوخ" data-en="Featured Scholars">أبرز الشيوخ</span>
+                  <span class="app-ui-sec-more" data-ar="الدليل" data-en="Directory">الدليل</span>
+                </div>
+                <div class="scholars-row-mini">
+                  <div class="scholar-mini-tile">
+                    <div class="scholar-avatar-badge">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                    </div>
+                    <span class="scholar-mini-name" data-ar="د. عبد الله بن صالح" data-en="Dr. Abdullah">د. عبد الله بن صالح</span>
+                  </div>
+                  <div class="scholar-mini-tile">
+                    <div class="scholar-avatar-badge">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                    </div>
+                    <span class="scholar-mini-name" data-ar="الشيخ محمد بن علي" data-en="Sh. Mohammed">الشيخ محمد بن علي</span>
+                  </div>
+                  <div class="scholar-mini-tile">
+                    <div class="scholar-avatar-badge">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                    </div>
+                    <span class="scholar-mini-name" data-ar="الشيخ أحمد بن سالم" data-en="Sh. Ahmed">الشيخ أحمد بن سالم</span>
+                  </div>
+                  <div class="scholar-mini-tile">
+                    <div class="scholar-avatar-badge">
+                      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                    </div>
+                    <span class="scholar-mini-name" data-ar="الشيخ سعيد باوزير" data-en="Sh. Saeed">الشيخ سعيد باوزير</span>
+                  </div>
+                </div>
+
               </div>
+
+              <!-- 5. Floating Rounded 5-Tab Bottom Navigation Bar -->
+              <div class="floating-bottom-nav">
+                <div class="fbn-item active">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+                  <span data-ar="الرئيسية" data-en="Home">الرئيسية</span>
+                </div>
+                <div class="fbn-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L9 7h6l-3-5z"/><path d="M4 10v11h16V10l-8-5-8 5z"/></svg>
+                  <span data-ar="المساجد" data-en="Mosques">المساجد</span>
+                </div>
+                <div class="fbn-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                  <span data-ar="الشيوخ" data-en="Scholars">الشيوخ</span>
+                </div>
+                <div class="fbn-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                  <span data-ar="المكتبة" data-en="Library">المكتبة</span>
+                </div>
+                <div class="fbn-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                  <span data-ar="المزيد" data-en="More">المزيد</span>
+                </div>
+              </div>
+
             </div>
+          </div>
+        </div>
 
-            <div class="screen-body">
-              <div class="screen-section-title">
-                <span data-ar="أحدث الدروس العلمية" data-en="Recent Scientific Lessons">أحدث الدروس العلمية</span>
-                <span style="font-size: 9px; color: var(--primary);" data-ar="الكل" data-en="View All">الكل</span>
-              </div>
-
-              <div class="screen-card">
-                <div class="screen-card-icon">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                  </svg>
-                </div>
-                <div class="screen-card-content">
-                  <div class="screen-card-title" data-ar="شرح كتاب التوحيد — المجلس 1" data-en="Kitab At-Tawheed — Part 1">شرح كتاب التوحيد — المجلس 1</div>
-                  <div class="screen-sheikh-badge">
-                    <span>•</span> <span data-ar="سلاسل العقيدة الموثقة" data-en="Verified Aqeedah Series">سلاسل العقيدة الموثقة</span>
-                  </div>
-                  <div class="screen-card-sub" data-ar="جامع الصديق • 45 د" data-en="Al-Siddiq Mosque • 45m">جامع الصديق • 45 د</div>
-                </div>
-              </div>
-
-              <div class="screen-card">
-                <div class="screen-card-icon" style="background: rgba(197, 160, 89, 0.15); color: var(--accent-gold-dark);">
-                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
-                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
-                  </svg>
-                </div>
-                <div class="screen-card-content">
-                  <div class="screen-card-title" data-ar="عمدة الأحكام — كتاب الصلاة" data-en="Umdat Al-Ahkam — Prayer">عمدة الأحكام — كتاب الصلاة</div>
-                  <div class="screen-sheikh-badge">
-                    <span>•</span> <span data-ar="متون الفقه والحديث" data-en="Fiqh & Hadith Texts">متون الفقه والحديث</span>
-                  </div>
-                  <div class="screen-card-sub" data-ar="ملف PDF مرفق مع الدرس" data-en="Attached PDF included">ملف PDF مرفق مع الدرس</div>
-                </div>
-              </div>
-
-              <div class="screen-audio-widget">
-                <div class="screen-audio-info">
-                  <div class="screen-audio-play-btn">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
-                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
-                    </svg>
-                  </div>
-                  <div class="screen-audio-text">
-                    <div class="screen-audio-title" data-ar="الأربعون النووية — الحديث 1" data-en="An-Nawawi 40 — Hadith 1">الأربعون النووية — الحديث 1</div>
-                    <div class="screen-audio-sheikh" data-ar="شغال بدون إنترنت • 12:40" data-en="Playing Offline • 12:40">شغال بدون إنترنت • 12:40</div>
-                  </div>
-                </div>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M18 15l-6-6-6 6"/>
-                </svg>
-              </div>
+        <!-- Floating Chips Dock (Overlay on Desktop, Clean Docked Row Below Phone on Mobile < 768px) -->
+        <div class="hero-chips-dock">
+          <div class="floating-chip floating-chip-1">
+            <div class="floating-chip-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
             </div>
+            <div>
+              <div class="floating-chip-title" data-ar="مكتبة بدون إنترنت" data-en="Offline Audio Library">مكتبة بدون إنترنت</div>
+              <div class="floating-chip-sub" data-ar="استماع فوري بدون تقطيع" data-en="Instant background playback">استماع فوري بدون تقطيع</div>
+            </div>
+          </div>
 
-            <div class="screen-bottom-nav">
-              <div class="screen-nav-item active">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
-                <span data-ar="الرئيسية" data-en="Home">الرئيسية</span>
-              </div>
-              <div class="screen-nav-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L9 7h6l-3-5z"></path><path d="M4 10v11h16V10l-8-5-8 5z"></path></svg>
-                <span data-ar="المساجد" data-en="Mosques">المساجد</span>
-              </div>
-              <div class="screen-nav-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
-                <span data-ar="الشيوخ" data-en="Scholars">الشيوخ</span>
-              </div>
-              <div class="screen-nav-item">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon></svg>
-                <span data-ar="المكتبة" data-en="Library">المكتبة</span>
-              </div>
+          <div class="floating-chip floating-chip-2">
+            <div class="floating-chip-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+              </svg>
+            </div>
+            <div>
+              <div class="floating-chip-title" data-ar="جداول الدروس الأسبوعية" data-en="Weekly Lesson Schedules">جداول الدروس الأسبوعية</div>
+              <div class="floating-chip-sub" data-ar="مواعيد المساجد المحدثة" data-en="Real-time mosque timings">مواعيد المساجد المحدثة</div>
             </div>
           </div>
         </div>
@@ -352,99 +372,285 @@
     </div>
   </section>
 
-  <!-- App Screenshots Tour Section -->
+  <!-- App Screenshots Tour Section (6 Authentic App Screens) -->
   <section id="screenshots" class="section">
     <div class="container">
       <div class="section-header" data-reveal>
-        <span class="section-badge" data-ar="لقطات الشاشة" data-en="Screenshots">لقطات الشاشة</span>
+        <span class="section-badge" data-ar="6 شاشات حية من التطبيق" data-en="6 Real App Screens">6 شاشات حية من التطبيق</span>
         <h2 class="section-title" data-ar="جولة داخل التطبيق" data-en="Inside the Haseelah App">جولة داخل التطبيق</h2>
-        <p class="section-description" data-ar="استعرض شاشات تطبيق حصيلة المصممة بوضوح وبساطة عربية أصيلة وتجربة استخدام سريعة الاستجابة." data-en="Preview Haseelah's serene Arabic-first interface crafted for clarity, speed, and focus.">
-          استعرض شاشات تطبيق حصيلة المصممة بوضوح وبساطة عربية أصيلة وتجربة استخدام سريعة الاستجابة.
+        <p class="section-description" data-ar="تصفح واجهات تطبيق حصيلة الحقيقية بتصميمها العربي الأصيل، من الرئيسية وصفحات المشايخ والمساجد إلى المكتبة الصوتية دون إنترنت." data-en="Explore Haseelah's authentic Arabic-first screens, from Home, Scholar Profiles, and Mosque Timetables to the Offline Library.">
+          تصفح واجهات تطبيق حصيلة الحقيقية بتصميمها العربي الأصيل، من الرئيسية وصفحات المشايخ والمساجد إلى المكتبة الصوتية دون إنترنت.
         </p>
       </div>
 
-      <div class="screenshots-gallery">
-        <!-- Screen 1: Home -->
-        <div class="screenshot-item" data-reveal data-reveal-delay="1">
+      <!-- Interactive Tour Controls (Navigation Pills + Arrows) -->
+      <div class="tour-controls" data-reveal>
+        <div class="tour-pills">
+          <button type="button" class="tour-pill active" data-ar="1. الرئيسية" data-en="1. Home">1. الرئيسية</button>
+          <button type="button" class="tour-pill" data-ar="2. صفحة الشيخ" data-en="2. Sheikh Profile">2. صفحة الشيخ</button>
+          <button type="button" class="tour-pill" data-ar="3. صفحة المسجد" data-en="3. Mosque Details">3. صفحة المسجد</button>
+          <button type="button" class="tour-pill" data-ar="4. دليل المساجد" data-en="4. Mosques">4. دليل المساجد</button>
+          <button type="button" class="tour-pill" data-ar="5. دليل الشيوخ" data-en="5. Sheikhs">5. دليل الشيوخ</button>
+          <button type="button" class="tour-pill" data-ar="6. المكتبة الخاصة" data-en="6. Library">6. المكتبة الخاصة</button>
+        </div>
+
+        <div class="tour-arrows">
+          <button type="button" id="tour-prev" class="tour-arrow-btn" aria-label="Previous Screen">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+          </button>
+          <button type="button" id="tour-next" class="tour-arrow-btn" aria-label="Next Screen">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- 6-Screen Horizontal Showcase Track -->
+      <div class="tour-track" id="tour-track" data-reveal>
+
+        <!-- 1. Home Screen -->
+        <div class="tour-slide is-focused">
           <div class="device-frame">
             <div class="device-notch"></div>
             <div class="device-screen">
-              <img src="assets/screenshots/home.png" alt="واجهة الرئيسية في تطبيق حصيلة" class="device-real-img">
-              <div class="device-fallback-ui">
-                <div class="df-topbar">
-                  <div class="df-topbar-title" data-ar="حصيلة • الرئيسية" data-en="Haseelah • Home">حصيلة • الرئيسية</div>
-                  <div class="df-topbar-sub" data-ar="العصر 03:18 م • عدن" data-en="Asr 03:18 PM">العصر 03:18 م • عدن</div>
+              <div class="app-ui-root">
+                <div class="app-ui-header">
+                  <div class="app-ui-brand">
+                    <span class="app-ui-brand-title" data-ar="حصيلة" data-en="Haseelah">حصيلة</span>
+                    <span class="app-ui-brand-sub" data-ar="الرئيسية" data-en="Home">الرئيسية</span>
+                  </div>
+                  <span class="app-ui-date-pill" data-ar="عدن • 7 ديسمبر" data-en="Aden • Dec 7">عدن • 7 ديسمبر</span>
                 </div>
-                <div class="df-body">
-                  <div class="df-card">
-                    <div class="df-pill" data-ar="محاضرة قادمة" data-en="Upcoming">محاضرة قادمة</div>
-                    <div class="df-line-main" style="margin-top:4px;" data-ar="شرح الأصول الثلاثة" data-en="Al-Usul Al-Thalatha">شرح الأصول الثلاثة</div>
-                    <div class="df-line-sub" data-ar="بعد صلاة المغرب • جامع الصديق" data-en="After Maghrib • Al-Siddiq">بعد صلاة المغرب • جامع الصديق</div>
-                  </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">▶</div>
-                      <div>
-                        <div class="df-line-main" data-ar="أحدث الصوتيات المضافة" data-en="Latest Audio">أحدث الصوتيات المضافة</div>
-                        <div class="df-line-sub" data-ar="فقه العبادات — الدرس الرابع" data-en="Fiqh of Worship — #4">فقه العبادات — الدرس الرابع</div>
-                      </div>
+                <div class="app-ui-scroll">
+                  <div class="app-ui-prayer-card">
+                    <div class="prayer-card-top">
+                      <span style="font-size: 8.5px; font-weight: 800;" data-ar="أوقات الصلاة" data-en="Prayer Times">أوقات الصلاة</span>
+                      <span class="prayer-loc-pill" data-ar="عدن" data-en="Aden">عدن</span>
+                    </div>
+                    <div class="prayer-next-row">
+                      <span class="prayer-next-label" data-ar="القادمة" data-en="Next">القادمة</span>
+                      <span class="prayer-next-value" data-ar="العشاء 6:45 م" data-en="Isha 6:45 PM">العشاء 6:45 م</span>
                     </div>
                   </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">🕌</div>
-                      <div>
-                        <div class="df-line-main" data-ar="شيوخ مميزون" data-en="Featured Scholars">شيوخ مميزون</div>
-                        <div class="df-line-sub" data-ar="ملفات موثقة وسلاسل علمية" data-en="Verified biographies">ملفات موثقة وسلاسل علمية</div>
-                      </div>
+
+                  <div class="app-ui-sec-head"><span data-ar="محاضرات قادمة" data-en="Upcoming Lectures">محاضرات قادمة</span></div>
+                  <div class="app-ui-card">
+                    <span class="upcoming-tag-mini" data-ar="قادمة" data-en="Upcoming">قادمة</span>
+                    <div class="mini-title" data-ar="شرح كتاب التوحيد" data-en="Kitab At-Tawheed">شرح كتاب التوحيد</div>
+                    <div class="mini-sub" data-ar="الشيخ د. عبد الله بن صالح" data-en="Sheikh Dr. Abdullah bin Saleh">الشيخ د. عبد الله بن صالح</div>
+                  </div>
+
+                  <div class="app-ui-sec-head"><span data-ar="أبرز الشيوخ" data-en="Top Scholars">أبرز الشيوخ</span></div>
+                  <div class="scholars-row-mini">
+                    <div class="scholar-mini-tile">
+                      <div class="scholar-avatar-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                      <span class="scholar-mini-name" data-ar="د. عبد الله" data-en="Dr. Abdullah">د. عبد الله</span>
+                    </div>
+                    <div class="scholar-mini-tile">
+                      <div class="scholar-avatar-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                      <span class="scholar-mini-name" data-ar="أ. محمد علي" data-en="Sh. Mohammed">أ. محمد علي</span>
+                    </div>
+                    <div class="scholar-mini-tile">
+                      <div class="scholar-avatar-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                      <span class="scholar-mini-name" data-ar="أ. أحمد سالم" data-en="Sh. Ahmed">أ. أحمد سالم</span>
+                    </div>
+                    <div class="scholar-mini-tile">
+                      <div class="scholar-avatar-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                      <span class="scholar-mini-name" data-ar="سعيد باوزير" data-en="Sh. Saeed">سعيد باوزير</span>
                     </div>
                   </div>
+
+                  <div class="app-ui-sec-head"><span data-ar="أحدث الإضافات" data-en="Latest Additions">أحدث الإضافات</span></div>
+                  <div class="app-ui-card">
+                    <div class="mini-title" data-ar="دروس من رياض الصالحين" data-en="Riyad As-Salihin Lessons">دروس من رياض الصالحين</div>
+                    <div class="mini-sub" data-ar="صوتيات • الشيخ محمد بن علي" data-en="Audio • Sheikh Mohammed bin Ali">صوتيات • الشيخ محمد بن علي</div>
+                  </div>
+                </div>
+                <div class="floating-bottom-nav">
+                  <div class="fbn-item active"><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></div>
+                  <div class="fbn-item"><span data-ar="المساجد" data-en="Mosques">المساجد</span></div>
+                  <div class="fbn-item"><span data-ar="الشيوخ" data-en="Scholars">الشيوخ</span></div>
+                  <div class="fbn-item"><span data-ar="المكتبة" data-en="Library">المكتبة</span></div>
+                  <div class="fbn-item"><span data-ar="المزيد" data-en="More">المزيد</span></div>
                 </div>
               </div>
             </div>
           </div>
           <div class="screenshot-caption">
             <div class="screenshot-title" data-ar="الشاشة الرئيسية" data-en="Home Screen">الشاشة الرئيسية</div>
-            <div class="screenshot-desc" data-ar="مواقيت الصلاة، المحاضرات القادمة وأحدث الإضافات." data-en="Prayer times, upcoming lectures & latest additions.">مواقيت الصلاة، المحاضرات القادمة وأحدث الإضافات.</div>
+            <div class="screenshot-desc" data-ar="أوقات الصلاة، المحاضرات القادمة، أبرز الشيوخ وأحدث الإضافات." data-en="Prayer times, upcoming lectures, top scholars & latest content.">أوقات الصلاة، المحاضرات القادمة، أبرز الشيوخ وأحدث الإضافات.</div>
           </div>
         </div>
 
-        <!-- Screen 2: Offline Library -->
-        <div class="screenshot-item" data-reveal data-reveal-delay="2">
+        <!-- 2. Sheikh Profile Screen -->
+        <div class="tour-slide">
           <div class="device-frame">
             <div class="device-notch"></div>
             <div class="device-screen">
-              <img src="assets/screenshots/library.png" alt="المكتبة الصوتية والكتب بدون إنترنت" class="device-real-img">
-              <div class="device-fallback-ui">
-                <div class="df-topbar">
-                  <div class="df-topbar-title" data-ar="المكتبة العلمية" data-en="Scientific Library">المكتبة العلمية</div>
-                  <div class="df-topbar-sub" data-ar="صوتيات • مرئيات • كتب • منشورات" data-en="Audio • Video • Books • Posts">صوتيات • مرئيات • كتب • منشورات</div>
+              <div class="app-ui-root">
+                <div class="sheikh-emerald-banner">
+                  <div class="scholar-avatar-badge lg">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                  </div>
+                  <div class="sheikh-banner-name" data-ar="الشيخ د. عبد الله بن صالح" data-en="Sheikh Dr. Abdullah bin Saleh">الشيخ د. عبد الله بن صالح</div>
+                  <span class="sheikh-mosque-pill" data-ar="جامع الرحمن" data-en="Al-Rahman Mosque">جامع الرحمن</span>
                 </div>
-                <div class="df-body">
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">🎧</div>
+
+                <div class="app-ui-scroll" style="padding-bottom: 12px;">
+                  <div class="app-ui-card">
+                    <div class="mini-title" data-ar="نبذة عن الشيخ" data-en="About the Scholar">نبذة عن الشيخ</div>
+                    <div class="mini-sub" data-ar="إمام وخطيب جامع الرحمن بالمنصورة، مهتم بتدريس العقيدة والفقه." data-en="Imam at Al-Rahman Mosque, teaching Aqeedah & Fiqh.">إمام وخطيب جامع الرحمن بالمنصورة، مهتم بتدريس العقيدة والفقه.</div>
+                    <div class="yt-crimson-pill">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                      <span data-ar="قناة الشيخ على يوتيوب" data-en="Sheikh's YouTube Channel">قناة الشيخ على يوتيوب</span>
+                    </div>
+                  </div>
+
+                  <div class="app-ui-card">
+                    <div class="mini-title" style="margin-bottom: 4px;" data-ar="الجدول العلمي الأسبوعي" data-en="Weekly Schedule">الجدول العلمي الأسبوعي</div>
+                    <div class="timeline-mini-row">
+                      <span class="day-pill-green" data-ar="السبت" data-en="Sat">السبت</span>
                       <div>
-                        <div class="df-line-main" data-ar="كتاب التوحيد — المجلس 3" data-en="Kitab At-Tawheed #3">كتاب التوحيد — المجلس 3</div>
-                        <div class="df-line-sub" data-ar="محفوظ بدون إنترنت ✓" data-en="Saved Offline ✓">محفوظ بدون إنترنت ✓</div>
+                        <div class="mini-title" style="font-size:8.5px;" data-ar="شرح كتاب التوحيد" data-en="Kitab At-Tawheed">شرح كتاب التوحيد</div>
+                        <div class="mini-sub" data-ar="بعد صلاة المغرب" data-en="After Maghrib">بعد صلاة المغرب</div>
+                      </div>
+                    </div>
+                    <div class="timeline-mini-row">
+                      <span class="day-pill-green" data-ar="الأحد" data-en="Sun">الأحد</span>
+                      <div>
+                        <div class="mini-title" style="font-size:8.5px;" data-ar="دروس من رياض الصالحين" data-en="Riyad As-Salihin">دروس من رياض الصالحين</div>
+                        <div class="mini-sub" data-ar="بعد صلاة العشاء" data-en="After Isha">بعد صلاة العشاء</div>
                       </div>
                     </div>
                   </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">🎬</div>
+
+                  <div class="content-tabs-mini">
+                    <span class="active" data-ar="صوتيات" data-en="Audio">صوتيات</span>
+                    <span data-ar="مرئيات" data-en="Video">مرئيات</span>
+                    <span data-ar="مكتبة" data-en="Books">مكتبة</span>
+                    <span data-ar="مقالات" data-en="Posts">مقالات</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screenshot-caption">
+            <div class="screenshot-title" data-ar="صفحة الشيخ" data-en="Sheikh Profile">صفحة الشيخ</div>
+            <div class="screenshot-desc" data-ar="النبذة، قناة يوتيوب، الجدول الأسبوعي، وكافة سلاسل الشيخ." data-en="Biography, YouTube channel, weekly schedule & all media.">النبذة، قناة يوتيوب، الجدول الأسبوعي، وكافة سلاسل الشيخ.</div>
+          </div>
+        </div>
+
+        <!-- 3. Mosque Details Screen -->
+        <div class="tour-slide">
+          <div class="device-frame">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <div class="app-ui-root">
+                <div class="mosque-scenic-banner">
+                  <svg class="mosque-scenic-icon" width="60" height="60" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L9 7h6l-3-5z"/><path d="M4 10v11h16V10l-8-5-8 5z"/></svg>
+                  <div style="font-size: 12px; font-weight: 900;" data-ar="جامع الرحمن" data-en="Al-Rahman Mosque">جامع الرحمن</div>
+                  <div style="font-size: 8px; opacity: 0.9;" data-ar="المنصورة — عدن" data-en="Al-Mansoora — Aden">المنصورة — عدن</div>
+                </div>
+
+                <div class="app-ui-scroll" style="padding-bottom: 62px;">
+                  <div class="app-ui-sec-head"><span data-ar="الجدول العلمي الأسبوعي" data-en="Weekly Timetable">الجدول العلمي الأسبوعي</span></div>
+                  <div class="app-ui-card">
+                    <div class="timeline-mini-row">
+                      <span class="day-pill-green" data-ar="السبت" data-en="Sat">السبت</span>
+                      <div style="flex:1;">
+                        <div class="mini-title" style="font-size:8.5px;" data-ar="شرح كتاب التوحيد" data-en="Kitab At-Tawheed">شرح كتاب التوحيد</div>
+                        <div class="mini-sub" data-ar="بعد صلاة المغرب - العشاء" data-en="Maghrib - Isha">بعد صلاة المغرب - العشاء</div>
+                      </div>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1C5D42" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <div class="timeline-mini-row">
+                      <span class="day-pill-green" data-ar="الثلاثاء" data-en="Tue">الثلاثاء</span>
+                      <div style="flex:1;">
+                        <div class="mini-title" style="font-size:8.5px;" data-ar="شرح بلوغ المرام" data-en="Bulugh Al-Maram">شرح بلوغ المرام</div>
+                        <div class="mini-sub" data-ar="بعد صلاة المغرب" data-en="After Maghrib">بعد صلاة المغرب</div>
+                      </div>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1C5D42" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                    <div class="timeline-mini-row">
+                      <span class="day-pill-green" data-ar="الخميس" data-en="Thu">الخميس</span>
+                      <div style="flex:1;">
+                        <div class="mini-title" style="font-size:8.5px;" data-ar="تفسير جزء عمّ" data-en="Tafseer Juz Amma">تفسير جزء عمّ</div>
+                        <div class="mini-sub" data-ar="بعد صلاة الفجر" data-en="After Fajr">بعد صلاة الفجر</div>
+                      </div>
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1C5D42" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Pinned Resident Sheikh Card -->
+                <div class="mosque-pinned-sheikh">
+                  <div class="scholar-avatar-badge">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg>
+                  </div>
+                  <div style="flex:1;">
+                    <div style="font-size: 7px; font-weight: 700; color: #1C5D42;" data-ar="الشيخ المقيم" data-en="Resident Scholar">الشيخ المقيم</div>
+                    <div class="mini-title" data-ar="الشيخ د. عبد الله بن صالح" data-en="Sheikh Dr. Abdullah bin Saleh">الشيخ د. عبد الله بن صالح</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screenshot-caption">
+            <div class="screenshot-title" data-ar="صفحة المسجد" data-en="Mosque Details">صفحة المسجد</div>
+            <div class="screenshot-desc" data-ar="واجهة المسجد، الجدول العلمي الأسبوعي، وبطاقة الشيخ المقيم." data-en="Mosque header, weekly schedule & resident scholar card.">واجهة المسجد، الجدول العلمي الأسبوعي، وبطاقة الشيخ المقيم.</div>
+          </div>
+        </div>
+
+        <!-- 4. Mosques Directory Screen -->
+        <div class="tour-slide">
+          <div class="device-frame">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <div class="app-ui-root">
+                <div class="app-ui-header">
+                  <div class="app-ui-brand">
+                    <span class="app-ui-brand-title" data-ar="دليل المساجد" data-en="Mosques Directory">دليل المساجد</span>
+                    <span class="app-ui-brand-sub" data-ar="استعرض الجوامع والمحافظات" data-en="Explore verified mosques">استعرض الجوامع والمحافظات</span>
+                  </div>
+                </div>
+
+                <div class="app-ui-scroll" style="padding-bottom: 12px;">
+                  <div class="search-bar-mini">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <span data-ar="ابحث باسم المسجد..." data-en="Search mosque name...">ابحث باسم المسجد...</span>
+                  </div>
+
+                  <div class="filter-pills-mini">
+                    <span class="fp-mini active" data-ar="الكل" data-en="All">الكل</span>
+                    <span class="fp-mini" data-ar="عدن" data-en="Aden">عدن</span>
+                    <span class="fp-mini" data-ar="أبين" data-en="Abyan">أبين</span>
+                  </div>
+
+                  <div class="app-ui-card">
+                    <div style="display:flex; gap:8px; align-items:center;">
+                      <div class="scholar-avatar-badge" style="border-radius:10px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L9 7h6l-3-5z"/><path d="M4 10v11h16V10l-8-5-8 5z"/></svg></div>
                       <div>
-                        <div class="df-line-main" data-ar="آداب طالب العلم (مرئي)" data-en="Etiquette of Knowledge">آداب طالب العلم (مرئي)</div>
-                        <div class="df-line-sub" data-ar="مشغل سريع ومباشر" data-en="Instant distraction-free">مشغل سريع ومباشر</div>
+                        <div class="mini-title" data-ar="جامع الرحمن — المنصورة، عدن" data-en="Al-Rahman Mosque — Aden">جامع الرحمن — المنصورة، عدن</div>
+                        <div class="mini-sub" data-ar="الشيخ د. عبد الله بن صالح" data-en="Sheikh Dr. Abdullah bin Saleh">الشيخ د. عبد الله بن صالح</div>
                       </div>
                     </div>
                   </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">📖</div>
+
+                  <div class="app-ui-card">
+                    <div style="display:flex; gap:8px; align-items:center;">
+                      <div class="scholar-avatar-badge" style="border-radius:10px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L9 7h6l-3-5z"/><path d="M4 10v11h16V10l-8-5-8 5z"/></svg></div>
                       <div>
-                        <div class="df-line-main" data-ar="متن الورقات PDF" data-en="Al-Waraqat PDF">متن الورقات PDF</div>
-                        <div class="df-line-sub" data-ar="قراءة وحفظ محلي" data-en="Read & save locally">قراءة وحفظ محلي</div>
+                        <div class="mini-title" data-ar="جامع النور — خورمكسر، عدن" data-en="Al-Noor Mosque — Aden">جامع النور — خورمكسر، عدن</div>
+                        <div class="mini-sub" data-ar="الشيخ محمد بن علي" data-en="Sheikh Mohammed bin Ali">الشيخ محمد بن علي</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="app-ui-card">
+                    <div style="display:flex; gap:8px; align-items:center;">
+                      <div class="scholar-avatar-badge" style="border-radius:10px;"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L9 7h6l-3-5z"/><path d="M4 10v11h16V10l-8-5-8 5z"/></svg></div>
+                      <div>
+                        <div class="mini-title" data-ar="جامع الخير — جعار، أبين" data-en="Al-Khair Mosque — Abyan">جامع الخير — جعار، أبين</div>
+                        <div class="mini-sub" data-ar="الشيخ سعيد باوزير" data-en="Sheikh Saeed Bawazir">الشيخ سعيد باوزير</div>
                       </div>
                     </div>
                   </div>
@@ -453,43 +659,62 @@
             </div>
           </div>
           <div class="screenshot-caption">
-            <div class="screenshot-title" data-ar="المكتبة الشاملة" data-en="Offline Library">المكتبة الشاملة</div>
-            <div class="screenshot-desc" data-ar="تشغيل صوتي في الخلفية وتحميل للاستماع دون نت." data-en="Background audio playback & offline downloads.">تشغيل صوتي في الخلفية وتحميل للاستماع دون نت.</div>
+            <div class="screenshot-title" data-ar="دليل المساجد" data-en="Mosques Directory">دليل المساجد</div>
+            <div class="screenshot-desc" data-ar="تصفية سريعة حسب المحافظة والمديرية للوصول لأقرب جامع." data-en="Quick city & district filtering to locate mosques.">تصفية سريعة حسب المحافظة والمديرية للوصول لأقرب جامع.</div>
           </div>
         </div>
 
-        <!-- Screen 3: Mosques & Schedules -->
-        <div class="screenshot-item" data-reveal data-reveal-delay="3">
+        <!-- 5. Sheikhs Directory Screen -->
+        <div class="tour-slide">
           <div class="device-frame">
             <div class="device-notch"></div>
             <div class="device-screen">
-              <img src="assets/screenshots/mosque.png" alt="دليل المساجد وجداول الدروس" class="device-real-img">
-              <div class="device-fallback-ui">
-                <div class="df-topbar">
-                  <div class="df-topbar-title" data-ar="المساجد والدروس" data-en="Mosques & Lessons">المساجد والدروس</div>
-                  <div class="df-topbar-sub" data-ar="تصفية حسب المحافظة والمديرية" data-en="Filter by city & district">تصفية حسب المحافظة والمديرية</div>
-                </div>
-                <div class="df-body">
-                  <div class="df-card">
-                    <div class="df-pill" data-ar="جامع الصديق" data-en="Al-Siddiq Mosque">جامع الصديق</div>
-                    <div class="df-line-main" style="margin-top:4px;" data-ar="السبت: تفسير السعدي" data-en="Sat: Tafseer Al-Saadi">السبت: تفسير السعدي</div>
-                    <div class="df-line-sub" data-ar="بعد صلاة الفجر يومياً" data-en="Daily after Fajr">بعد صلاة الفجر يومياً</div>
+              <div class="app-ui-root">
+                <div class="app-ui-header">
+                  <div class="app-ui-brand">
+                    <span class="app-ui-brand-title" data-ar="دليل الشيوخ" data-en="Scholars Directory">دليل الشيوخ</span>
+                    <span class="app-ui-brand-sub" data-ar="المشايخ والدعاة المعتمدون" data-en="Verified scholars & lecturers">المشايخ والدعاة المعتمدون</span>
                   </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">📅</div>
+                </div>
+
+                <div class="app-ui-scroll" style="padding-bottom: 12px;">
+                  <div class="search-bar-mini">
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <span data-ar="ابحث باسم الشيخ..." data-en="Search scholar name...">ابحث باسم الشيخ...</span>
+                  </div>
+
+                  <div class="filter-pills-mini">
+                    <span class="fp-mini active" data-ar="الكل" data-en="All">الكل</span>
+                    <span class="fp-mini" data-ar="عدن" data-en="Aden">عدن</span>
+                    <span class="fp-mini" data-ar="أبين" data-en="Abyan">أبين</span>
+                  </div>
+
+                  <div class="app-ui-card">
+                    <div style="display:flex; gap:8px; align-items:center;">
+                      <div class="scholar-avatar-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
                       <div>
-                        <div class="df-line-main" data-ar="الثلاثاء: بلوغ المرام" data-en="Tue: Bulugh Al-Maram">الثلاثاء: بلوغ المرام</div>
-                        <div class="df-line-sub" data-ar="بعد صلاة المغرب — العشاء" data-en="Maghrib to Isha">بعد صلاة المغرب — العشاء</div>
+                        <div class="mini-title" data-ar="الشيخ د. عبد الله بن صالح" data-en="Sheikh Dr. Abdullah bin Saleh">الشيخ د. عبد الله بن صالح</div>
+                        <div class="mini-sub" data-ar="جامع الرحمن — المنصورة، عدن" data-en="Al-Rahman Mosque — Aden">جامع الرحمن — المنصورة، عدن</div>
                       </div>
                     </div>
                   </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">📍</div>
+
+                  <div class="app-ui-card">
+                    <div style="display:flex; gap:8px; align-items:center;">
+                      <div class="scholar-avatar-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
                       <div>
-                        <div class="df-line-main" data-ar="الاتجاه للمسجد" data-en="Directions to Mosque">الاتجاه للمسجد</div>
-                        <div class="df-line-sub" data-ar="فتح الموقع على الخريطة" data-en="Open in Maps">فتح الموقع على الخريطة</div>
+                        <div class="mini-title" data-ar="الشيخ محمد بن علي" data-en="Sheikh Mohammed bin Ali">الشيخ محمد بن علي</div>
+                        <div class="mini-sub" data-ar="جامع النور — خورمكسر، عدن" data-en="Al-Noor Mosque — Aden">جامع النور — خورمكسر، عدن</div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="app-ui-card">
+                    <div style="display:flex; gap:8px; align-items:center;">
+                      <div class="scholar-avatar-badge"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/></svg></div>
+                      <div>
+                        <div class="mini-title" data-ar="الشيخ أحمد بن سالم" data-en="Sheikh Ahmed bin Salem">الشيخ أحمد بن سالم</div>
+                        <div class="mini-sub" data-ar="جامع الخير — جعار، أبين" data-en="Al-Khair Mosque — Abyan">جامع الخير — جعار، أبين</div>
                       </div>
                     </div>
                   </div>
@@ -498,59 +723,57 @@
             </div>
           </div>
           <div class="screenshot-caption">
-            <div class="screenshot-title" data-ar="المساجد والجداول" data-en="Mosques & Schedules">المساجد والجداول</div>
-            <div class="screenshot-desc" data-ar="دليل المساجد ومواعيد الدروس الأسبوعية الثابتة." data-en="Mosque directory and recurring weekly lessons.">دليل المساجد ومواعيد الدروس الأسبوعية الثابتة.</div>
+            <div class="screenshot-title" data-ar="دليل الشيوخ" data-en="Sheikhs Directory">دليل الشيوخ</div>
+            <div class="screenshot-desc" data-ar="بحث فوري عن المشايخ ومناطقهم والمساجد التي يدرّسون فيها." data-en="Instant scholar search filtered by mosque and area.">بحث فوري عن المشايخ ومناطقهم والمساجد التي يدرّسون فيها.</div>
           </div>
         </div>
 
-        <!-- Screen 4: Sheikh Profile & Portal -->
-        <div class="screenshot-item" data-reveal data-reveal-delay="4">
+        <!-- 6. Offline Library Screen -->
+        <div class="tour-slide">
           <div class="device-frame">
             <div class="device-notch"></div>
             <div class="device-screen">
-              <img src="assets/screenshots/sheikh.png" alt="صفحة الشيخ وبوابة الإدارة" class="device-real-img">
-              <div class="device-fallback-ui">
-                <div class="df-topbar">
-                  <div class="df-topbar-title" data-ar="ملف الشيخ" data-en="Scholar Profile">ملف الشيخ</div>
-                  <div class="df-topbar-sub" data-ar="سلاسل، صوتيات، وجدول الدروس" data-en="Series, audio & timetable">سلاسل، صوتيات، وجدول الدروس</div>
+              <div class="app-ui-root">
+                <div class="app-ui-header">
+                  <div class="app-ui-brand">
+                    <span class="app-ui-brand-title" data-ar="المكتبة الخاصة" data-en="Offline Library">المكتبة الخاصة</span>
+                    <span class="app-ui-brand-sub" data-ar="متاح دون اتصال بالإنترنت" data-en="Available Offline">متاح دون اتصال بالإنترنت</span>
+                  </div>
                 </div>
-                <div class="df-body">
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">👤</div>
-                      <div>
-                        <div class="df-line-main" data-ar="السيرة والتزكية" data-en="Biography & Bio">السيرة والتزكية</div>
-                        <div class="df-line-sub" data-ar="نبذة علمية وروابط رسمية" data-en="Verified background">نبذة علمية وروابط رسمية</div>
-                      </div>
-                    </div>
+
+                <div class="app-ui-scroll" style="padding-bottom: 12px;">
+                  <div class="segmented-mini">
+                    <span class="active" data-ar="التنزيلات" data-en="Downloads">التنزيلات</span>
+                    <span data-ar="المفضلة" data-en="Favorites">المفضلة</span>
                   </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">🎙️</div>
-                      <div>
-                        <div class="df-line-main" data-ar="بوابة الشيخ والداعية" data-en="Sheikh Hub">بوابة الشيخ والداعية</div>
-                        <div class="df-line-sub" data-ar="إدارة الجدول ورفع الدروس" data-en="Manage schedule & uploads">إدارة الجدول ورفع الدروس</div>
-                      </div>
-                    </div>
+
+                  <div class="app-ui-card">
+                    <span class="upcoming-tag-mini" data-ar="محفوظ بدون نت ✓" data-en="Saved Offline ✓">محفوظ بدون نت ✓</span>
+                    <div class="mini-title" data-ar="شرح كتاب التوحيد — المجلس 1" data-en="Kitab At-Tawheed — #1">شرح كتاب التوحيد — المجلس 1</div>
+                    <div class="mini-sub" data-ar="صوتيات MP3 • الشيخ د. عبد الله بن صالح" data-en="MP3 Audio • Dr. Abdullah bin Saleh">صوتيات MP3 • الشيخ د. عبد الله بن صالح</div>
                   </div>
-                  <div class="df-card">
-                    <div class="df-card-row">
-                      <div class="df-dot">✓</div>
-                      <div>
-                        <div class="df-line-main" data-ar="انضم كشيخ من التطبيق" data-en="Apply inside the app">انضم كشيخ من التطبيق</div>
-                        <div class="df-line-sub" data-ar="توثيق فوري ومراجعة" data-en="Direct in-app verification">توثيق فوري ومراجعة</div>
-                      </div>
-                    </div>
+
+                  <div class="app-ui-card">
+                    <span class="upcoming-tag-mini" data-ar="محفوظ بدون نت ✓" data-en="Saved Offline ✓">محفوظ بدون نت ✓</span>
+                    <div class="mini-title" data-ar="الأربعون النووية — الشرح الكامل" data-en="An-Nawawi 40 Hadiths">الأربعون النووية — الشرح الكامل</div>
+                    <div class="mini-sub" data-ar="صوتيات MP3 • الشيخ أحمد بن سالم" data-en="MP3 Audio • Sheikh Ahmed bin Salem">صوتيات MP3 • الشيخ أحمد بن سالم</div>
+                  </div>
+
+                  <div class="app-ui-card">
+                    <span class="upcoming-tag-mini" data-ar="ملف PDF جاهز ✓" data-en="PDF Ready ✓">ملف PDF جاهز ✓</span>
+                    <div class="mini-title" data-ar="دروس من رياض الصالحين (كتاب)" data-en="Riyad As-Salihin (Book)">دروس من رياض الصالحين (كتاب)</div>
+                    <div class="mini-sub" data-ar="مكتبة • الشيخ محمد بن علي" data-en="Book • Sheikh Mohammed bin Ali">مكتبة • الشيخ محمد بن علي</div>
                   </div>
                 </div>
               </div>
             </div>
           </div>
           <div class="screenshot-caption">
-            <div class="screenshot-title" data-ar="ملفات المشايخ" data-en="Scholar Profiles">ملفات المشايخ</div>
-            <div class="screenshot-desc" data-ar="استعراض شروح المشايخ وإدارة دروسهم بيسر." data-en="Browse scholar series and manage schedules easily.">استعراض شروح المشايخ وإدارة دروسهم بيسر.</div>
+            <div class="screenshot-title" data-ar="المكتبة الخاصة" data-en="Offline Library">المكتبة الخاصة</div>
+            <div class="screenshot-desc" data-ar="التنزيلات والمفضلة لتشغيل الدروس وقراءة الكتب دون إنترنت." data-en="Downloads & Favorites for offline playback and study.">التنزيلات والمفضلة لتشغيل الدروس وقراءة الكتب دون إنترنت.</div>
           </div>
         </div>
+
       </div>
     </div>
   </section>
@@ -642,7 +865,7 @@
             </div>
             <div class="sheikh-feat-item">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              <span data-ar="يمكن للمشايخ طلب التوثيق مباشرة من داخل تطبيق حصيلة" data-en="Verified scholars can apply directly from inside the Haseelah app">يمكن للمشايخ طلب التوثيق مباشرة من داخل تطبيق حصيلة</span>
+              <span data-ar="يمكن للمشايخ تقديم طلب التوثيق مباشرة من داخل تطبيق حصيلة" data-en="Verified scholars can apply directly from inside the Haseelah app">يمكن للمشايخ تقديم طلب التوثيق مباشرة من داخل تطبيق حصيلة</span>
             </div>
           </div>
         </div>
