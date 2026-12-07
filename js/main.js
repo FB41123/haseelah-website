@@ -6,9 +6,9 @@
 
 // Single centralized configuration for APK downloads & release metadata
 const APP_CONFIG = {
-  apkUrl: "", // Paste Cloudflare R2 direct APK link here later
+  apkUrl: "https://pub-10244a3ee51847439e0f496f0948e97c.r2.dev/releases/Hasselah_V1.0.0.apk",
   version: "v1.0.0",
-  size: "قريباً",
+  size: "28.26 MB",
   minAndroid: "Android 8.0+"
 };
 
