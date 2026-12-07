@@ -1,6 +1,6 @@
 # Haseelah (حصيلة) — Official Landing Website
 
-Sleek, production-grade, zero-dependency static landing website for the **Haseelah (حصيلة)** Islamic educational mobile application. Fully bilingual (Arabic RTL default with instant English LTR toggle) and audit-ready for Google Cloud Verification & YouTube API Services compliance.
+Sleek, production-grade, zero-dependency static landing website for the **Haseelah (حصيلة)** Islamic educational mobile application. Fully bilingual (Arabic RTL default with instant English LTR toggle) and audit-ready for Google Cloud Verification & YouTube API Services compliance..
 
 ---
 
