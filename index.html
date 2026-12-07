@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-ar="حصيلة — منصة الدروس العلمية والمحاضرات الإسلامية" data-en="Haseelah — Islamic Scientific Lessons & Lectures Platform">حصيلة — منصة الدروس العلمية والمحاضرات الإسلامية</title>
+  <meta name="description" content="تطبيق حصيلة: منصتك الموثوقة للاستماع للدروس العلمية والمحاضرات الصوتية والمرئية، التعرف على المشايخ ومساجدهم، ومتابعة الجداول ومواقيت الصلاة دون إنترنت.">
+  <meta name="keywords" content="حصيلة, دروس علمية, محاضرات إسلامية, صوتيات بدون إنترنت, مساجد الشيوخ, أوقات الصلاة, فقه, توحيد, تفسير">
+  <meta name="theme-color" content="#1C5D42">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="img/app-icon.png">
+  <link rel="apple-touch-icon" href="img/app-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="حصيلة (Haseelah) — منصة الدروس العلمية والمحاضرات">
+  <meta property="og:description" content="تطبيقك الموثوق للاستماع للدروس بدون إنترنت، ومتابعة المشايخ والمساجد ومواقيت الصلاة.">
+  <meta property="og:image" content="img/app-icon.png">
+  <meta property="og:type" content="website">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient Glow Background -->
+  <div class="bg-ambient"></div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Haseelah Home">
+        <img src="img/logo.svg" alt="Haseelah Icon" class="brand-icon">
+        <div class="brand-text">
+          <span class="brand-name" data-ar="حصيلة" data-en="Haseelah">حصيلة</span>
+          <span class="brand-tagline" data-ar="منصة الدروس والمحاضرات" data-en="Islamic Lectures Platform">منصة الدروس والمحاضرات</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="nav-menu" aria-label="Main Navigation">
+        <a href="#features" class="nav-link" data-ar="المميزات" data-en="Features">المميزات</a>
+        <a href="#screenshots" class="nav-link" data-ar="جولة في التطبيق" data-en="App Tour">جولة في التطبيق</a>
+        <a href="#showcase" class="nav-link" data-ar="استعراض المزايا" data-en="Showcase">استعراض المزايا</a>
+        <a href="#download" class="nav-link" data-ar="التحميل" data-en="Download">التحميل</a>
+        <a href="privacy.html" class="nav-link" data-ar="الخصوصية" data-en="Privacy">الخصوصية</a>
+        <a href="terms.html" class="nav-link" data-ar="الشروط" data-en="Terms">الشروط</a>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle-btn" onclick="toggleHaseelahLang()" aria-label="Switch Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-label">English</span>
+        </button>
+
+        <button type="button" class="mobile-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero pattern-overlay">
+    <div class="container hero-grid">
+
+      <!-- Hero Text Content -->
+      <div class="hero-content" data-reveal>
+        <div class="badge-tag">
+          <span class="badge-dot"></span>
+          <span data-ar="تطبيق إسلامي علمي مجاني للأندرويد" data-en="Free Islamic Knowledge App for Android">تطبيق إسلامي علمي مجاني للأندرويد</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-ar="حصيلة — منصة" data-en="Haseelah — The Premier">حصيلة — منصة</span>
+          <span class="text-gradient" data-ar="الدروس العلمية والمحاضرات" data-en="Islamic Scientific Lectures">الدروس العلمية والمحاضرات</span>
+          <span data-ar="الصوتية والمرئية" data-en="& Audio Platform">الصوتية والمرئية</span>
+        </h1>
+
+        <p class="hero-description" data-ar="تطبيقك الموثوق للاستماع لدروس ومحاضرات المشايخ بدون إنترنت، والتعرف على المساجد، ومتابعة الجداول العلمية ومواقيت الصلاة بدقة وانسيابية تامة." data-en="Your trusted mobile platform to listen to scholarly lectures offline, explore verified mosques, and follow weekly academic schedules and accurate prayer times seamlessly.">
+          تطبيقك الموثوق للاستماع لدروس ومحاضرات المشايخ بدون إنترنت، والتعرف على المساجد، ومتابعة الجداول العلمية ومواقيت الصلاة بدقة وانسيابية تامة.
+        </p>
+
+        <!-- Primary Download APK & Tour Buttons -->
+        <div class="hero-cta-group">
+          <a href="#download" class="store-btn animated-emerald-pill js-apk-download">
+            <svg class="store-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <div class="store-btn-text">
+              <span class="store-btn-small" data-ar="نسخة الأندرويد المباشرة" data-en="Direct Android Release">نسخة الأندرويد المباشرة</span>
+              <span class="store-btn-large" data-ar="تحميل التطبيق (APK)" data-en="Download App (APK)">تحميل التطبيق (APK)</span>
+            </div>
+          </a>
+
+          <a href="#screenshots" class="store-btn store-btn-secondary">
+            <div class="store-btn-text">
+              <span class="store-btn-large" data-ar="جولة داخل التطبيق" data-en="Take App Tour">جولة داخل التطبيق</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="hero-trust-badges">
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <span data-ar="100% موثوق وبلا إعلانات" data-en="100% Verified & Ad-Free">100% موثوق وبلا إعلانات</span>
+          </div>
+
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 14 14"></polyline>
+            </svg>
+            <span data-ar="استماع دون اتصال بالإنترنت" data-en="Full Offline Audio Player">استماع دون اتصال بالإنترنت</span>
+          </div>
+
+          <div class="trust-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span data-ar="مكتبة علمية مجانية لوجه الله" data-en="Purely Non-Profit Platform">مكتبة علمية مجانية لوجه الله</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Phone Showcase Mockup -->
+      <div class="hero-visual" data-reveal="scale" data-reveal-delay="1">
+        <div class="mockup-glow"></div>
+
+        <!-- Floating Chip 1 -->
+        <div class="floating-chip floating-chip-1">
+          <div class="floating-chip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+          </div>
+          <div>
+            <div class="floating-chip-title" data-ar="مكتبة بدون إنترنت" data-en="Offline Audio Library">مكتبة بدون إنترنت</div>
+            <div class="floating-chip-sub" data-ar="استماع فوري بدون تقطيع" data-en="Instant background playback">استماع فوري بدون تقطيع</div>
+          </div>
+        </div>
+
+        <!-- Floating Chip 2 -->
+        <div class="floating-chip floating-chip-2">
+          <div class="floating-chip-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+            </svg>
+          </div>
+          <div>
+            <div class="floating-chip-title" data-ar="جداول الدروس الأسبوعية" data-en="Weekly Lesson Schedules">جداول الدروس الأسبوعية</div>
+            <div class="floating-chip-sub" data-ar="مواعيد المساجد المحدثة" data-en="Real-time mosque timings">مواعيد المساجد المحدثة</div>
+          </div>
+        </div>
+
+        <!-- Phone Shell -->
+        <div class="phone-shell hero-phone-float">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="screen-header">
+              <div class="screen-header-top">
+                <span class="screen-app-title" data-ar="حصيلة" data-en="Haseelah">حصيلة</span>
+                <span class="screen-prayer-badge" data-ar="المغرب • 05:32 م" data-en="Maghrib • 5:32 PM">المغرب • 05:32 م</span>
+              </div>
+              <div class="screen-search-box">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <span data-ar="ابحث عن درس أو شيخ أو مسجد..." data-en="Search lessons, sheikhs, mosques...">ابحث عن درس أو شيخ أو مسجد...</span>
+              </div>
+            </div>
+
+            <div class="screen-body">
+              <div class="screen-section-title">
+                <span data-ar="أحدث الدروس العلمية" data-en="Recent Scientific Lessons">أحدث الدروس العلمية</span>
+                <span style="font-size: 9px; color: var(--primary);" data-ar="الكل" data-en="View All">الكل</span>
+              </div>
+
+              <div class="screen-card">
+                <div class="screen-card-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                </div>
+                <div class="screen-card-content">
+                  <div class="screen-card-title" data-ar="شرح كتاب التوحيد — المجلس 1" data-en="Kitab At-Tawheed — Part 1">شرح كتاب التوحيد — المجلس 1</div>
+                  <div class="screen-sheikh-badge">
+                    <span>•</span> <span data-ar="سلاسل العقيدة الموثقة" data-en="Verified Aqeedah Series">سلاسل العقيدة الموثقة</span>
+                  </div>
+                  <div class="screen-card-sub" data-ar="جامع الصديق • 45 د" data-en="Al-Siddiq Mosque • 45m">جامع الصديق • 45 د</div>
+                </div>
+              </div>
+
+              <div class="screen-card">
+                <div class="screen-card-icon" style="background: rgba(197, 160, 89, 0.15); color: var(--accent-gold-dark);">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                  </svg>
+                </div>
+                <div class="screen-card-content">
+                  <div class="screen-card-title" data-ar="عمدة الأحكام — كتاب الصلاة" data-en="Umdat Al-Ahkam — Prayer">عمدة الأحكام — كتاب الصلاة</div>
+                  <div class="screen-sheikh-badge">
+                    <span>•</span> <span data-ar="متون الفقه والحديث" data-en="Fiqh & Hadith Texts">متون الفقه والحديث</span>
+                  </div>
+                  <div class="screen-card-sub" data-ar="ملف PDF مرفق مع الدرس" data-en="Attached PDF included">ملف PDF مرفق مع الدرس</div>
+                </div>
+              </div>
+
+              <div class="screen-audio-widget">
+                <div class="screen-audio-info">
+                  <div class="screen-audio-play-btn">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                      <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                    </svg>
+                  </div>
+                  <div class="screen-audio-text">
+                    <div class="screen-audio-title" data-ar="الأربعون النووية — الحديث 1" data-en="An-Nawawi 40 — Hadith 1">الأربعون النووية — الحديث 1</div>
+                    <div class="screen-audio-sheikh" data-ar="شغال بدون إنترنت • 12:40" data-en="Playing Offline • 12:40">شغال بدون إنترنت • 12:40</div>
+                  </div>
+                </div>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 15l-6-6-6 6"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="screen-bottom-nav">
+              <div class="screen-nav-item active">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+                <span data-ar="الرئيسية" data-en="Home">الرئيسية</span>
+              </div>
+              <div class="screen-nav-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L9 7h6l-3-5z"></path><path d="M4 10v11h16V10l-8-5-8 5z"></path></svg>
+                <span data-ar="المساجد" data-en="Mosques">المساجد</span>
+              </div>
+              <div class="screen-nav-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                <span data-ar="الشيوخ" data-en="Scholars">الشيوخ</span>
+              </div>
+              <div class="screen-nav-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon></svg>
+                <span data-ar="المكتبة" data-en="Library">المكتبة</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features Grid Section -->
+  <section id="features" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-badge" data-ar="مميزات صُممت لخدمة العلم" data-en="Crafted for Seekers of Knowledge">مميزات صُممت لخدمة العلم</span>
+        <h2 class="section-title" data-ar="كل ما يحتاجه طالب العلم في مكان واحد" data-en="Everything a Seeker of Knowledge Needs">كل ما يحتاجه طالب العلم في مكان واحد</h2>
+        <p class="section-description" data-ar="واجهة راقية مصممة بعناية فائقة لتسهيل الاستماع والتعلم والمتابعة اليومية لدروس المشايخ." data-en="A serene, purpose-built interface designed to facilitate studying, listening, and following verified scholars daily.">
+          واجهة راقية مصممة بعناية فائقة لتسهيل الاستماع والتعلم والمتابعة اليومية لدروس المشايخ.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card" data-reveal data-reveal-delay="1">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title" data-ar="المكتبة الصوتية بدون إنترنت" data-en="Offline-First Audio Library">المكتبة الصوتية بدون إنترنت</h3>
+          <p class="feature-description" data-ar="حمّل السلاسل العلمية والكتب واستمع إليها في أي وقت وأي مكان دون استهلاك باقة الإنترنت مع استئناف الاستماع التلقائي في الخلفية." data-en="Download audio series and books for offline listening anywhere, anytime, with automatic background playback and position resume.">
+            حمّل السلاسل العلمية والكتب واستمع إليها في أي وقت وأي مكان دون استهلاك باقة الإنترنت مع استئناف الاستماع التلقائي في الخلفية.
+          </p>
+          <div class="feature-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span data-ar="تشغيل كامل في الخلفية" data-en="Full Background Playback">تشغيل كامل في الخلفية</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-reveal data-reveal-delay="2">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2L9 7h6l-3-5z"></path>
+              <path d="M4 10v11h16V10l-8-5-8 5z"></path>
+              <path d="M9 21v-6a3 3 0 0 1 6 0v6"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title" data-ar="دليل المشايخ والمساجد المعتمدة" data-en="Verified Scholars & Mosques">دليل المشايخ والمساجد المعتمدة</h3>
+          <p class="feature-description" data-ar="تعرّف على المشايخ المعتمدين، والمساجد التي يقيمون فيها دروسهم العلمية، مع روابط مباشرة لمواقع المساجد وسيرهم الذاتية." data-en="Explore verified scholars and their resident mosques, complete with interactive map locations, biographies, and published curriculum.">
+            تعرّف على المشايخ المعتمدين، والمساجد التي يقيمون فيها دروسهم العلمية، مع روابط مباشرة لمواقع المساجد وسيرهم الذاتية.
+          </p>
+          <div class="feature-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span data-ar="مواقع جغرافية وسير ذاتية" data-en="Direct Map Navigation">مواقع جغرافية وسير ذاتية</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-reveal data-reveal-delay="3">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title" data-ar="الجداول العلمية والمحاضرات" data-en="Live Lecture Schedules">الجداول العلمية والمحاضرات</h3>
+          <p class="feature-description" data-ar="جداول أسبوعية دقيقة للدروس المقامة في المساجد والمحاضرات الخاصة القادمة لترتيب وقتك العلمي دون تفويت أي مجلس." data-en="Real-time weekly schedules for mosque lessons and upcoming special lectures, keeping you always informed.">
+            جداول أسبوعية دقيقة للدروس المقامة في المساجد والمحاضرات الخاصة القادمة لترتيب وقتك العلمي دون تفويت أي مجلس.
+          </p>
+          <div class="feature-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span data-ar="تحديث لحظي للمواعيد" data-en="Always Up-to-Date">تحديث لحظي للمواعيد</span>
+          </div>
+        </div>
+
+        <div class="feature-card" data-reveal data-reveal-delay="4">
+          <div class="feature-icon-wrapper">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3 class="feature-title" data-ar="مواقيت الصلاة الدقيقة" data-en="Accurate Prayer Times">مواقيت الصلاة الدقيقة</h3>
+          <p class="feature-description" data-ar="حساب فلكي دقيق لمواقيت الصلاة بناءً على موقعك الجغرافي دون أي تتبع لبياناتك الشخصية، مع تنبيهات الصلوات القادمة." data-en="Accurate astronomical prayer time calculations based on your local coordinates with zero invasive tracking.">
+            حساب فلكي دقيق لمواقيت الصلاة بناءً على موقعك الجغرافي دون أي تتبع لبياناتك الشخصية، مع تنبيهات الصلوات القادمة.
+          </p>
+          <div class="feature-tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span data-ar="حساب محلي آمن ودقيق" data-en="Private & Accurate">حساب محلي آمن ودقيق</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- App Screenshots Tour Section -->
+  <section id="screenshots" class="section">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-badge" data-ar="لقطات الشاشة" data-en="Screenshots">لقطات الشاشة</span>
+        <h2 class="section-title" data-ar="جولة داخل التطبيق" data-en="Inside the Haseelah App">جولة داخل التطبيق</h2>
+        <p class="section-description" data-ar="استعرض شاشات تطبيق حصيلة المصممة بوضوح وبساطة عربية أصيلة وتجربة استخدام سريعة الاستجابة." data-en="Preview Haseelah's serene Arabic-first interface crafted for clarity, speed, and focus.">
+          استعرض شاشات تطبيق حصيلة المصممة بوضوح وبساطة عربية أصيلة وتجربة استخدام سريعة الاستجابة.
+        </p>
+      </div>
+
+      <div class="screenshots-gallery">
+        <!-- Screen 1: Home -->
+        <div class="screenshot-item" data-reveal data-reveal-delay="1">
+          <div class="device-frame">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <img src="assets/screenshots/home.png" alt="واجهة الرئيسية في تطبيق حصيلة" class="device-real-img">
+              <div class="device-fallback-ui">
+                <div class="df-topbar">
+                  <div class="df-topbar-title" data-ar="حصيلة • الرئيسية" data-en="Haseelah • Home">حصيلة • الرئيسية</div>
+                  <div class="df-topbar-sub" data-ar="العصر 03:18 م • عدن" data-en="Asr 03:18 PM">العصر 03:18 م • عدن</div>
+                </div>
+                <div class="df-body">
+                  <div class="df-card">
+                    <div class="df-pill" data-ar="محاضرة قادمة" data-en="Upcoming">محاضرة قادمة</div>
+                    <div class="df-line-main" style="margin-top:4px;" data-ar="شرح الأصول الثلاثة" data-en="Al-Usul Al-Thalatha">شرح الأصول الثلاثة</div>
+                    <div class="df-line-sub" data-ar="بعد صلاة المغرب • جامع الصديق" data-en="After Maghrib • Al-Siddiq">بعد صلاة المغرب • جامع الصديق</div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">▶</div>
+                      <div>
+                        <div class="df-line-main" data-ar="أحدث الصوتيات المضافة" data-en="Latest Audio">أحدث الصوتيات المضافة</div>
+                        <div class="df-line-sub" data-ar="فقه العبادات — الدرس الرابع" data-en="Fiqh of Worship — #4">فقه العبادات — الدرس الرابع</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">🕌</div>
+                      <div>
+                        <div class="df-line-main" data-ar="شيوخ مميزون" data-en="Featured Scholars">شيوخ مميزون</div>
+                        <div class="df-line-sub" data-ar="ملفات موثقة وسلاسل علمية" data-en="Verified biographies">ملفات موثقة وسلاسل علمية</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screenshot-caption">
+            <div class="screenshot-title" data-ar="الشاشة الرئيسية" data-en="Home Screen">الشاشة الرئيسية</div>
+            <div class="screenshot-desc" data-ar="مواقيت الصلاة، المحاضرات القادمة وأحدث الإضافات." data-en="Prayer times, upcoming lectures & latest additions.">مواقيت الصلاة، المحاضرات القادمة وأحدث الإضافات.</div>
+          </div>
+        </div>
+
+        <!-- Screen 2: Offline Library -->
+        <div class="screenshot-item" data-reveal data-reveal-delay="2">
+          <div class="device-frame">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <img src="assets/screenshots/library.png" alt="المكتبة الصوتية والكتب بدون إنترنت" class="device-real-img">
+              <div class="device-fallback-ui">
+                <div class="df-topbar">
+                  <div class="df-topbar-title" data-ar="المكتبة العلمية" data-en="Scientific Library">المكتبة العلمية</div>
+                  <div class="df-topbar-sub" data-ar="صوتيات • مرئيات • كتب • منشورات" data-en="Audio • Video • Books • Posts">صوتيات • مرئيات • كتب • منشورات</div>
+                </div>
+                <div class="df-body">
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">🎧</div>
+                      <div>
+                        <div class="df-line-main" data-ar="كتاب التوحيد — المجلس 3" data-en="Kitab At-Tawheed #3">كتاب التوحيد — المجلس 3</div>
+                        <div class="df-line-sub" data-ar="محفوظ بدون إنترنت ✓" data-en="Saved Offline ✓">محفوظ بدون إنترنت ✓</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">🎬</div>
+                      <div>
+                        <div class="df-line-main" data-ar="آداب طالب العلم (مرئي)" data-en="Etiquette of Knowledge">آداب طالب العلم (مرئي)</div>
+                        <div class="df-line-sub" data-ar="مشغل سريع ومباشر" data-en="Instant distraction-free">مشغل سريع ومباشر</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">📖</div>
+                      <div>
+                        <div class="df-line-main" data-ar="متن الورقات PDF" data-en="Al-Waraqat PDF">متن الورقات PDF</div>
+                        <div class="df-line-sub" data-ar="قراءة وحفظ محلي" data-en="Read & save locally">قراءة وحفظ محلي</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screenshot-caption">
+            <div class="screenshot-title" data-ar="المكتبة الشاملة" data-en="Offline Library">المكتبة الشاملة</div>
+            <div class="screenshot-desc" data-ar="تشغيل صوتي في الخلفية وتحميل للاستماع دون نت." data-en="Background audio playback & offline downloads.">تشغيل صوتي في الخلفية وتحميل للاستماع دون نت.</div>
+          </div>
+        </div>
+
+        <!-- Screen 3: Mosques & Schedules -->
+        <div class="screenshot-item" data-reveal data-reveal-delay="3">
+          <div class="device-frame">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <img src="assets/screenshots/mosque.png" alt="دليل المساجد وجداول الدروس" class="device-real-img">
+              <div class="device-fallback-ui">
+                <div class="df-topbar">
+                  <div class="df-topbar-title" data-ar="المساجد والدروس" data-en="Mosques & Lessons">المساجد والدروس</div>
+                  <div class="df-topbar-sub" data-ar="تصفية حسب المحافظة والمديرية" data-en="Filter by city & district">تصفية حسب المحافظة والمديرية</div>
+                </div>
+                <div class="df-body">
+                  <div class="df-card">
+                    <div class="df-pill" data-ar="جامع الصديق" data-en="Al-Siddiq Mosque">جامع الصديق</div>
+                    <div class="df-line-main" style="margin-top:4px;" data-ar="السبت: تفسير السعدي" data-en="Sat: Tafseer Al-Saadi">السبت: تفسير السعدي</div>
+                    <div class="df-line-sub" data-ar="بعد صلاة الفجر يومياً" data-en="Daily after Fajr">بعد صلاة الفجر يومياً</div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">📅</div>
+                      <div>
+                        <div class="df-line-main" data-ar="الثلاثاء: بلوغ المرام" data-en="Tue: Bulugh Al-Maram">الثلاثاء: بلوغ المرام</div>
+                        <div class="df-line-sub" data-ar="بعد صلاة المغرب — العشاء" data-en="Maghrib to Isha">بعد صلاة المغرب — العشاء</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">📍</div>
+                      <div>
+                        <div class="df-line-main" data-ar="الاتجاه للمسجد" data-en="Directions to Mosque">الاتجاه للمسجد</div>
+                        <div class="df-line-sub" data-ar="فتح الموقع على الخريطة" data-en="Open in Maps">فتح الموقع على الخريطة</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screenshot-caption">
+            <div class="screenshot-title" data-ar="المساجد والجداول" data-en="Mosques & Schedules">المساجد والجداول</div>
+            <div class="screenshot-desc" data-ar="دليل المساجد ومواعيد الدروس الأسبوعية الثابتة." data-en="Mosque directory and recurring weekly lessons.">دليل المساجد ومواعيد الدروس الأسبوعية الثابتة.</div>
+          </div>
+        </div>
+
+        <!-- Screen 4: Sheikh Profile & Portal -->
+        <div class="screenshot-item" data-reveal data-reveal-delay="4">
+          <div class="device-frame">
+            <div class="device-notch"></div>
+            <div class="device-screen">
+              <img src="assets/screenshots/sheikh.png" alt="صفحة الشيخ وبوابة الإدارة" class="device-real-img">
+              <div class="device-fallback-ui">
+                <div class="df-topbar">
+                  <div class="df-topbar-title" data-ar="ملف الشيخ" data-en="Scholar Profile">ملف الشيخ</div>
+                  <div class="df-topbar-sub" data-ar="سلاسل، صوتيات، وجدول الدروس" data-en="Series, audio & timetable">سلاسل، صوتيات، وجدول الدروس</div>
+                </div>
+                <div class="df-body">
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">👤</div>
+                      <div>
+                        <div class="df-line-main" data-ar="السيرة والتزكية" data-en="Biography & Bio">السيرة والتزكية</div>
+                        <div class="df-line-sub" data-ar="نبذة علمية وروابط رسمية" data-en="Verified background">نبذة علمية وروابط رسمية</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">🎙️</div>
+                      <div>
+                        <div class="df-line-main" data-ar="بوابة الشيخ والداعية" data-en="Sheikh Hub">بوابة الشيخ والداعية</div>
+                        <div class="df-line-sub" data-ar="إدارة الجدول ورفع الدروس" data-en="Manage schedule & uploads">إدارة الجدول ورفع الدروس</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="df-card">
+                    <div class="df-card-row">
+                      <div class="df-dot">✓</div>
+                      <div>
+                        <div class="df-line-main" data-ar="انضم كشيخ من التطبيق" data-en="Apply inside the app">انضم كشيخ من التطبيق</div>
+                        <div class="df-line-sub" data-ar="توثيق فوري ومراجعة" data-en="Direct in-app verification">توثيق فوري ومراجعة</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="screenshot-caption">
+            <div class="screenshot-title" data-ar="ملفات المشايخ" data-en="Scholar Profiles">ملفات المشايخ</div>
+            <div class="screenshot-desc" data-ar="استعراض شروح المشايخ وإدارة دروسهم بيسر." data-en="Browse scholar series and manage schedules easily.">استعراض شروح المشايخ وإدارة دروسهم بيسر.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive App Showcase Section -->
+  <section id="showcase" class="section section-alt">
+    <div class="container">
+      <div class="section-header" data-reveal>
+        <span class="section-badge" data-ar="تجربة مستخدم استثنائية" data-en="Exceptional User Experience">تجربة مستخدم استثنائية</span>
+        <h2 class="section-title" data-ar="استعراض ميزات تطبيق حصيلة" data-en="Interactive Feature Showcase">استعراض ميزات تطبيق حصيلة</h2>
+        <p class="section-description" data-ar="اضغط على الأقسام بالأسفل لمعاينة تجربة الاستخدام في مختلف شاشات التطبيق." data-en="Select an item below to preview how Haseelah organizes knowledge on your device.">
+          اضغط على الأقسام بالأسفل لمعاينة تجربة الاستخدام في مختلف شاشات التطبيق.
+        </p>
+      </div>
+
+      <div class="showcase-wrapper" data-reveal>
+        <div class="showcase-tabs">
+          <button type="button" class="showcase-tab active" data-tab="audio">
+            <div class="showcase-tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path></svg>
+            </div>
+            <div>
+              <div class="showcase-tab-title" data-ar="المكتبة الصوتية والتشغيل دون اتصال" data-en="Offline Audio Playback">المكتبة الصوتية والتشغيل دون اتصال</div>
+              <div class="showcase-tab-desc" data-ar="استمع للمتون والشروح العلمية مع تحكم كامل بالسرعة واستئناف الموضع تلقائياً." data-en="Listen to audio lessons with full playback speed control and memory bookmarking.">استمع للمتون والشروح العلمية مع تحكم كامل بالسرعة واستئناف الموضع تلقائياً.</div>
+            </div>
+          </button>
+
+          <button type="button" class="showcase-tab" data-tab="schedules">
+            <div class="showcase-tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line></svg>
+            </div>
+            <div>
+              <div class="showcase-tab-title" data-ar="جداول الدروس الأسبوعية والمحاضرات" data-en="Weekly Lecture Schedules">جداول الدروس الأسبوعية والمحاضرات</div>
+              <div class="showcase-tab-desc" data-ar="مواعيد واضحة ومقسمة حسب أوقات الصلوات مع تاريخ كامل وتفاصيل المسجد." data-en="Organized lesson agendas sorted by prayer times and mosque locations.">مواعيد واضحة ومقسمة حسب أوقات الصلوات مع تاريخ كامل وتفاصيل المسجد.</div>
+            </div>
+          </button>
+
+          <button type="button" class="showcase-tab" data-tab="mosques">
+            <div class="showcase-tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L9 7h6l-3-5z"></path><path d="M4 10v11h16V10l-8-5-8 5z"></path></svg>
+            </div>
+            <div>
+              <div class="showcase-tab-title" data-ar="دليل المساجد والشيوخ المعتمدين" data-en="Mosques & Scholars Directory">دليل المساجد والشيوخ المعتمدين</div>
+              <div class="showcase-tab-desc" data-ar="ملفات تعريفية موثقة للمشايخ ومساجدهم مع خريطة الوصول المباشرة." data-en="Verified scholar profiles with resident mosques and direct GPS directions.">ملفات تعريفية موثقة للمشايخ ومساجدهم مع خريطة الوصول المباشرة.</div>
+            </div>
+          </button>
+
+          <button type="button" class="showcase-tab" data-tab="prayers">
+            <div class="showcase-tab-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            </div>
+            <div>
+              <div class="showcase-tab-title" data-ar="أوقات الصلاة والتقويم الهجري" data-en="Prayer Times & Hijri Calendar">أوقات الصلاة والتقويم الهجري</div>
+              <div class="showcase-tab-desc" data-ar="عرض دقيق لمواقيت الصلوات الخمس مع الوقت المتبقي لكل صلاة." data-en="Precise prayer times with remaining countdown and Hijri date sync.">عرض دقيق لمواقيت الصلوات الخمس مع الوقت المتبقي لكل صلاة.</div>
+            </div>
+          </button>
+        </div>
+
+        <!-- Dynamic Preview Card Target -->
+        <div class="showcase-preview-card" id="showcase-preview-content"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sheikh Hub Banner Section (No exposed email / join form clutter) -->
+  <section id="sheikh-portal" class="section">
+    <div class="container">
+      <div class="sheikh-banner" data-reveal>
+        <div>
+          <div class="sheikh-banner-badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <span data-ar="بوابة خاصة للمشايخ المعتمدين" data-en="Verified Scholars Portal">بوابة خاصة للمشايخ المعتمدين</span>
+          </div>
+
+          <h2 class="sheikh-banner-title" data-ar="تجربة متكاملة لإدارة المحتوى والدروس العلمية" data-en="Integrated Hub for Publishing Islamic Lessons">تجربة متكاملة لإدارة المحتوى والدروس العلمية</h2>
+
+          <p class="sheikh-banner-text" data-ar="نظام متكامل داخل التطبيق يتيح للمشايخ المعتمدين إدارة جداولهم العلمية في المساجد، ونشر السلاسل الصوتية والكتب، ورفع المحاضرات المرئية بأمان." data-en="An integrated in-app dashboard empowering verified scholars to publish audio lectures, manage mosque lesson schedules, and upload video recordings securely.">
+            نظام متكامل داخل التطبيق يتيح للمشايخ المعتمدين إدارة جداولهم العلمية في المساجد، ونشر السلاسل الصوتية والكتب، ورفع المحاضرات المرئية بأمان.
+          </p>
+
+          <div class="sheikh-banner-features">
+            <div class="sheikh-feat-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-ar="رفع مرئي موثق ومباشر عبر واجهة YouTube API المعتمدة" data-en="Direct compliant video upload via official YouTube API Services">رفع مرئي موثق ومباشر عبر واجهة YouTube API المعتمدة</span>
+            </div>
+            <div class="sheikh-feat-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-ar="إدارة مرنة للدروس الأسبوعية والمحاضرات الخاصة القادمة" data-en="Flexible weekly lesson and upcoming special lecture schedules">إدارة مرنة للدروس الأسبوعية والمحاضرات الخاصة القادمة</span>
+            </div>
+            <div class="sheikh-feat-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-ar="يمكن للمشايخ طلب التوثيق مباشرة من داخل تطبيق حصيلة" data-en="Verified scholars can apply directly from inside the Haseelah app">يمكن للمشايخ طلب التوثيق مباشرة من داخل تطبيق حصيلة</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sheikh-banner-badge-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <polyline points="9 12 11 14 15 10"></polyline>
+          </svg>
+          <div class="sheikh-box-title" data-ar="حسابات مشايخ موثقة" data-en="Verified Scholar Accounts">حسابات مشايخ موثقة</div>
+          <div class="sheikh-box-text" data-ar="يتم تقديم طلبات التوثيق ومراجعتها مباشرة داخل التطبيق لضمان أصالة المحتوى العلمي وصيانته." data-en="Scholar verification requests are submitted and reviewed directly inside the app to safeguard content authenticity.">
+            يتم تقديم طلبات التوثيق ومراجعتها مباشرة داخل التطبيق لضمان أصالة المحتوى العلمي وصيانته.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Statistics / Values Strip -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card" data-reveal data-reveal-delay="1">
+          <div class="stat-number">100%</div>
+          <div class="stat-label" data-ar="مجاني لوجه الله تعالى" data-en="Completely Non-Profit">مجاني لوجه الله تعالى</div>
+        </div>
+
+        <div class="stat-card" data-reveal data-reveal-delay="2">
+          <div class="stat-number">0</div>
+          <div class="stat-label" data-ar="خالٍ تماماً من الإعلانات" data-en="Zero Commercial Ads">خالٍ تماماً من الإعلانات</div>
+        </div>
+
+        <div class="stat-card" data-reveal data-reveal-delay="3">
+          <div class="stat-number">Offline</div>
+          <div class="stat-label" data-ar="مكتبة صوتية دون إنترنت" data-en="Offline-First Playback">مكتبة صوتية دون إنترنت</div>
+        </div>
+
+        <div class="stat-card" data-reveal data-reveal-delay="4">
+          <div class="stat-number">Verified</div>
+          <div class="stat-label" data-ar="مشايخ ومساجد معتمدة" data-en="Verified Scholars & Mosques">مشايخ ومساجد معتمدة</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download APK Section -->
+  <section id="download" class="cta-section">
+    <div class="container">
+      <div class="cta-box" data-reveal>
+        <span class="section-badge" data-ar="التحميل المباشر للأندرويد" data-en="Direct Android Download">التحميل المباشر للأندرويد</span>
+        <h2 class="cta-title" data-ar="حمّل تطبيق حصيلة الآن" data-en="Download Haseelah Today">حمّل تطبيق حصيلة الآن</h2>
+        <p class="cta-text" data-ar="احصل على النسخة الرسمية من تطبيق حصيلة لنظام أندرويد واستفد من كامل المكتبة الصوتية، الكتب، وجداول الدروس العلمية في أي وقت." data-en="Get the official Android release of Haseelah and carry a serene library of Islamic lectures, books, and mosque schedules everywhere.">
+          احصل على النسخة الرسمية من تطبيق حصيلة لنظام أندرويد واستفد من كامل المكتبة الصوتية، الكتب، وجداول الدروس العلمية في أي وقت.
+        </p>
+
+        <div class="download-specs-row">
+          <span class="download-spec-pill" id="app-version-label">الإصدار: v1.0.0</span>
+          <span class="download-spec-pill" id="app-size-label">الحجم: قريباً</span>
+          <span class="download-spec-pill" id="app-min-android-label">Android 8.0+</span>
+        </div>
+
+        <div style="display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;">
+          <a href="#download" class="store-btn animated-emerald-pill js-apk-download">
+            <svg class="store-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <div class="store-btn-text">
+              <span class="store-btn-small" data-ar="ملف التثبيت المباشر" data-en="Direct Installer">ملف التثبيت المباشر</span>
+              <span class="store-btn-large" data-ar="تحميل التطبيق (APK)" data-en="Download App (APK)">تحميل التطبيق (APK)</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Friendly APK Coming Soon Modal -->
+  <div id="apk-coming-soon-modal" class="apk-modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="apk-modal-card">
+      <div class="apk-modal-icon">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+      </div>
+      <h3 class="apk-modal-title" data-ar="سيتم توفير رابط التحميل المباشر قريباً" data-en="Direct Download Available Soon">سيتم توفير رابط التحميل المباشر قريباً</h3>
+      <p class="apk-modal-text" data-ar="نضع اللمسات النهائية على ملف الحزمة الرسمية للتطبيق (APK)، وسيتاح رابط التحميل المباشر هنا فور اعتماده بإذن الله." data-en="We are finalizing the official Android APK release. The direct download link will be live here shortly.">
+        نضع اللمسات النهائية على ملف الحزمة الرسمية للتطبيق (APK)، وسيتاح رابط التحميل المباشر هنا فور اعتماده بإذن الله.
+      </p>
+      <button type="button" id="apk-modal-close-btn" class="apk-modal-close" data-ar="حسناً" data-en="Okay">حسناً</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Col 1: Brand & Bio -->
+        <div class="footer-brand">
+          <div class="footer-brand-title">
+            <img src="img/logo.svg" alt="Haseelah App Icon">
+            <span data-ar="تطبيق حصيلة" data-en="Haseelah App">تطبيق حصيلة</span>
+          </div>
+          <p class="footer-tagline" data-ar="منصة إسلامية علمية موثوقة تعنى بجمع ونشر الدروس العلمية والمحاضرات الصوتية والمرئية، وتيسير الاستماع والتعلم لوجه الله تعالى." data-en="A dedicated Islamic educational platform bringing authentic scientific lectures, verified scholar profiles, and offline audio study tools to seekers of knowledge worldwide.">
+            منصة إسلامية علمية موثوقة تعنى بجمع ونشر الدروس العلمية والمحاضرات الصوتية والمرئية، وتيسير الاستماع والتعلم لوجه الله تعالى.
+          </p>
+        </div>
+
+        <!-- Col 2: Navigation -->
+        <div>
+          <h4 class="footer-heading" data-ar="التنقل السريع" data-en="Quick Links">التنقل السريع</h4>
+          <ul class="footer-links">
+            <li><a href="#features" class="footer-link" data-ar="مميزات التطبيق" data-en="Features">مميزات التطبيق</a></li>
+            <li><a href="#screenshots" class="footer-link" data-ar="جولة في التطبيق" data-en="App Tour">جولة في التطبيق</a></li>
+            <li><a href="#showcase" class="footer-link" data-ar="استعراض الشاشات" data-en="App Showcase">استعراض الشاشات</a></li>
+            <li><a href="#download" class="footer-link" data-ar="تحميل التطبيق" data-en="Download App">تحميل التطبيق</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Legal & Compliance (Mandatory for Google/YouTube Verification) -->
+        <div>
+          <h4 class="footer-heading" data-ar="السياسات والامتثال" data-en="Policies & Compliance">السياسات والامتثال</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html" class="footer-link" data-ar="سياسة الخصوصية (Privacy Policy)" data-en="Privacy Policy">سياسة الخصوصية (Privacy Policy)</a></li>
+            <li><a href="terms.html" class="footer-link" data-ar="الشروط والأحكام (Terms of Service)" data-en="Terms of Service">الشروط والأحكام (Terms of Service)</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="footer-link" data-ar="سياسة خصوصية Google" data-en="Google Privacy Policy">سياسة خصوصية Google ↗</a></li>
+            <li><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" class="footer-link" data-ar="شروط خدمة YouTube" data-en="YouTube Terms of Service">شروط خدمة YouTube ↗</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Platform Rights -->
+        <div>
+          <h4 class="footer-heading" data-ar="الأمان والبيانات" data-en="Data & Permissions">الأمان والبيانات</h4>
+          <ul class="footer-links">
+            <li><a href="privacy.html#deletion" class="footer-link" data-ar="سياسة حذف البيانات" data-en="Data Deletion Info">سياسة حذف البيانات</a></li>
+            <li><a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" class="footer-link" data-ar="إدارة أذونات Google" data-en="Google Security Settings">إدارة أذونات Google ↗</a></li>
+            <li><a href="#sheikh-portal" class="footer-link" data-ar="بوابة المشايخ داخل التطبيق" data-en="In-App Scholars Portal">بوابة المشايخ داخل التطبيق</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div>
+          © 2026 <span data-ar="تطبيق حصيلة (Haseelah). جميع الحقوق محفوظة." data-en="Haseelah App. All rights reserved.">تطبيق حصيلة (Haseelah). جميع الحقوق محفوظة.</span>
+        </div>
+        <div>
+          <span data-ar="تم التطوير لوجه الله تعالى — خالٍ تماماً من الإعلانات" data-en="Crafted for the sake of Allah — 100% Non-Profit & Ad-Free">تم التطوير لوجه الله تعالى — خالٍ تماماً من الإعلانات</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
